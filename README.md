@@ -43,7 +43,7 @@ Consumption is highest in winter and lowest in summer, and weekends use more ene
 
 | | |
 |---|---|
-| ![Daily energy](figures/fig_daily_energy.png) | ![Hourly profile](figures/fig_hourly_profile.png) |
+| ![Daily energy](DailyEnergyConsumption.png) | ![Hourly profile](figures/fig_hourly_profile.png) |
 | ![Linear Regression](figures/fig_linear_regression.png) | ![ARIMA](figures/fig_arima.png) |
 
 More figures are in the [`figures`](figures) folder.
