@@ -72,7 +72,7 @@ More figures are in the [`figures`](figures) folder.
 │   └── additional_analysis.m      Hourly, weekday, monthly, peak, sub-meter and correlation analysis
 ├── figures/                       Result plots
 ├── report/                        Full project report (PDF)
-└── data/                          Place the dataset here (not included)
+└── data/                          
 ```
 
 ## Running the project
